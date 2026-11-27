@@ -156,6 +156,8 @@ http://192.168.10.118:7088/udp/233.18.204.97:5140
 http://192.168.10.118:7088/udp/233.18.204.92:5140
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/辽宁卫视.png" group-title="卫视",辽宁卫视
 http://192.168.10.118:7088/udp/233.18.204.96:5140
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/辽宁卫视.png" group-title="卫视",辽宁卫视 4K
+http://192.168.10.118:7088/udp/233.18.204.216:5140
 #EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/安徽卫视.png" group-title="卫视",安徽卫视
 http://192.168.10.118:7088/udp/233.18.204.93:5140
 #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/浙江卫视.png" group-title="卫视",浙江卫视
@@ -182,6 +184,8 @@ http://192.168.10.118:7088/udp/233.18.204.103:5140
 http://192.168.10.118:7088/udp/233.18.204.106:5140
 #EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/江西卫视.png" group-title="卫视",江西卫视
 http://192.168.10.118:7088/udp/233.18.204.95:5140
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/江西卫视.png" group-title="卫视",江西卫视 4K
+http://192.168.10.118:7088/udp/233.18.204.210:5140
 #EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/东南卫视.png" group-title="卫视",东南卫视
 http://192.168.10.118:7088/udp/233.18.204.94:5140
 #EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/海南卫视.png" group-title="卫视",海南卫视
