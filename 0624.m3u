@@ -3,7 +3,7 @@
 ##edited on 11-22-2025
 
 #上海
-#EXTM3U x-tvg-url="https://epg.deny.vip/sh/tel-epg.xml"
+#EXTM3U  x-tvg-url="https://epg.deny.vip/sh/tel-epg.xml"
 
 #EXTINF:-1 tvg-name="五星体育" tvg-logo="https://raw.githubusercontent.com/dsunn/dsunn.github.io/master/logo/Shanghai5.png" group-title="上海",五星体育
 http://ts.whatsever.eu.org:12223/udp/233.18.204.58:5140
@@ -50,8 +50,6 @@ http://ts.whatsever.eu.org:12223/udp/233.18.204.62:5140
 #央视
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/CCTV1.png" group-title="央视",CCTV-1
 http://ts.whatsever.eu.org:12223/udp/233.18.204.52:5140
-#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/CCTV1.png" group-title="央视",CCTV-1
-http://ts.whatsever.eu.org:12223/udp/233.18.204.168:5140
 #EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/CCTV2.png" group-title="央视",CCTV-2
 http://ts.whatsever.eu.org:12223/udp/233.18.204.68:5140
 #EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/CCTV3.png" group-title="央视",CCTV-3
@@ -139,12 +137,16 @@ http://ts.whatsever.eu.org:12223/udp/233.18.204.39:5140
 #卫视
 #EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/重庆卫视.png" group-title="卫视",重庆卫视
 http://ts.whatsever.eu.org:12223/udp/233.18.204.100:5140
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/重庆卫视.png" group-title="卫视",重庆卫视 4K50
+http://ts.whatsever.eu.org:12223/udp/233.18.204.236:5140
 #EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/四川卫视.png" group-title="卫视",四川卫视
 http://ts.whatsever.eu.org:12223/udp/233.18.204.99:5140
 #EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/四川卫视.png" group-title="卫视",四川卫视 4K50
 http://ts.whatsever.eu.org:12223/udp/233.18.204.225:5140
 #EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/贵州卫视.png" group-title="卫视",贵州卫视
 http://ts.whatsever.eu.org:12223/udp/233.18.204.101:5140
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/贵州卫视.png" group-title="卫视",贵州卫视 4K50
+http://ts.whatsever.eu.org:12223/udp/233.18.204.237:5140
 #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/湖南卫视.png" group-title="卫视",湖南卫视
 http://ts.whatsever.eu.org:12223/udp/233.18.204.86:5140
 #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/湖南卫视.png" group-title="卫视",湖南卫视 4K50
@@ -163,6 +165,8 @@ http://ts.whatsever.eu.org:12223/udp/233.18.204.97:5140
 http://ts.whatsever.eu.org:12223/udp/233.18.204.92:5140
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/辽宁卫视.png" group-title="卫视",辽宁卫视
 http://ts.whatsever.eu.org:12223/udp/233.18.204.96:5140
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/辽宁卫视.png" group-title="卫视",辽宁卫视 4K
+http://ts.whatsever.eu.org:12223/udp/233.18.204.216:5140
 #EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/安徽卫视.png" group-title="卫视",安徽卫视
 http://ts.whatsever.eu.org:12223/udp/233.18.204.93:5140
 #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/浙江卫视.png" group-title="卫视",浙江卫视
@@ -267,6 +271,8 @@ http://ts.whatsever.eu.org:12223/udp/233.18.204.167:5140
 http://ts.whatsever.eu.org:12223/udp/233.18.204.159:5140
 #EXTINF:-1 tvg-id="-1" tvg-name="BesTV 直播" tvg-logo="https://raw.githubusercontent.com/dsunn/dsunn.github.io/master/logo/bestv.png" group-title="BesTV",BesTV 直播
 http://ts.whatsever.eu.org:12223/udp/233.18.204.160:5140
+#EXTINF:-1 tvg-id="-1" tvg-name="BesTV 直播" tvg-logo="https://raw.githubusercontent.com/dsunn/dsunn.github.io/master/logo/bestv.png" group-title="BesTV",BesTV 直播
+http://ts.whatsever.eu.org:12223/udp/233.18.204.168:5140
 #EXTINF:-1 tvg-id="-1" tvg-name="BesTV 4k动画" tvg-logo="https://raw.githubusercontent.com/dsunn/dsunn.github.io/master/logo/bestv.png" group-title="BesTV",BesTV 4k动画
 http://ts.whatsever.eu.org:12223/udp/233.18.204.171:5140
 #EXTINF:-1 tvg-id="-1" tvg-name="BesTV 4k记录" tvg-logo="https://raw.githubusercontent.com/dsunn/dsunn.github.io/master/logo/bestv.png" group-title="BesTV",BesTV 4k记录
@@ -402,6 +408,50 @@ http://ts.whatsever.eu.org:12223/udp/233.18.204.148:5140
 http://ts.whatsever.eu.org:12223/udp/233.18.204.155:5140
 #EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/三沙卫视.png" group-title="卫视标清",三沙卫视
 http://ts.whatsever.eu.org:12223/udp/233.18.204.149:5140
+
+#测试
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/江西卫视.png" group-title="测试",江西卫视 4K
+http://ts.whatsever.eu.org:12223/udp/233.18.204.210:5140
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/江西卫视.png" group-title="测试",江西卫视-1 4K
+http://ts.whatsever.eu.org:12223/udp/233.18.204.233:5140
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/江西卫视.png" group-title="测试",江西卫视-2 4K
+http://ts.whatsever.eu.org:12223/udp/233.18.204.234:5140
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/江西卫视.png" group-title="测试",江西卫视-3 4K
+http://ts.whatsever.eu.org:12223/udp/233.18.204.235:5140
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/江西卫视.png" group-title="测试",江西卫视-4 4K
+http://ts.whatsever.eu.org:12223/udp/233.18.204.236:5140
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://raw.githubusercontent.com/dsunn/live/main/tv/江西卫视.png" group-title="测试",江西卫视-5 4K
+http://ts.whatsever.eu.org:12223/udp/233.18.204.237:5140
+
+#vod test
+#EXTINF:-1 group-title="vod" ,vod test 013
+https://hn.bfvvs.com/play/bmZE9NRd/index.m3u8
+#EXTINF:-1 group-title="vod" ,vod test 012
+https://hn.bfvvs.com/play/hls/aKr1w0ne/index.m3u8
+#EXTINF:-1 group-title="vod" ,vod test 3
+https://six.svipplay.com/rym3u8/9f/1a/9f1a2e99ecc385f2a6630f308030e754.m3u8
+#EXTINF:-1 group-title="vod" ,vod test 4
+https://six.svipplay.com/rym3u8/e4/76/e476b2ab76275af3cddc754bcfda4c6f.m3u8
+#EXTINF:-1 group-title="vod" ,vod test 5
+https://six.svipplay.com/rym3u8/d8/36/d83668058dffbfc43aaec3a548935865.m3u8
+#EXTINF:-1 group-title="vod" ,vod test 6
+https://six.svipplay.com/rym3u8/4b/b2/4bb2469694e716067fa3024a2395658e.m3u8
+#EXTINF:-1 group-title="vod" ,vod test 7
+https://six.svipplay.com/rym3u8/a4/d4/a4d45865503e8cf7d070877e0162a0b2.m3u8
+#EXTINF:-1 group-title="vod" ,vod test 8 合著谋杀案第一季 第01集
+https://vodcnd03.myqqdd.com/20260519/ZGMkziAB/index.m3u8
+#EXTINF:-1 group-title="vod" ,vod test 9 cia12
+https://vodcnd03.myqqdd.com/20260519/v5ncu5po/index.m3u8
+#EXTINF:-1 group-title="vod" ,vod test 10
+https://vodcnd03.myqqdd.com/20260519/v5ncu5po/3484kb/hls/index.m3u8
+#EXTINF:-1 group-title="vod" ,vod test 11
+#EXTINF:-1 group-title="vod" ,vod test 12
+#EXTINF:-1 group-title="vod" ,vod test 13
+#EXTINF:-1 group-title="vod" ,vod test 14
+#EXTINF:-1 group-title="vod" ,vod test 15
+#EXTINF:-1 group-title="vod" ,vod test 16
+#EXTINF:-1 group-title="vod" ,vod test 17
+#EXTINF:-1 group-title="vod" ,vod test 18
 
 #EXTINF:-1 group-title="vod" ,vod test 1
 https://bf.jisuziyuanbf.com/play/bkRR52va/index.m3u8
